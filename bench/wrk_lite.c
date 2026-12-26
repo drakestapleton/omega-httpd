@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MIT
 // wrk_lite.c: Multi-threaded Linux epoll HTTP/1.1 Keep-Alive load generator
 // Standard wrk-style client with microsecond latency histogram, strict HTTP 200
 // + body verification, error/drop accounting, and JSON output.
