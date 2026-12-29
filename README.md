@@ -22,7 +22,7 @@ A **`32.6 KiB` (`32,620 B`) pure seeded OM-2** static AArch64 HTTP/1.1 API serve
 
 ### 2. Real Raspberry Pi 5 (`hub` — 1× Cortex-A76 `CPU 3`, `128 MiB` cgroup v2, client on `CPU 2`)
 
-The exact same `32,620 B` static AArch64 ELF ran unmodified on Raspberry Pi 5 while live production sites (`www.aienos.com`, `interplane.io`) stayed `HTTP/2 200` on CPUs `0–1`:
+The exact same `32,620 B` static AArch64 ELF ran unmodified on Raspberry Pi 5 while live production sites (`www.aienos.com`, `omegese.com`) stayed `HTTP/2 200` on CPUs `0–1`:
 
 | Server (Pi 5, 1× Cortex-A76, `128 MiB` Cap) | `/json` `C=1` | `/json` `C=64` | `/plaintext` `C=64` | Peak `VmHWM` RAM |
 |---|---:|---:|---:|---:|

@@ -2,7 +2,7 @@
 """
 Bounded, Production-Safe Raspberry Pi 5 ('hub') 1-Core Benchmark Runner.
 CRITICAL SAFETY INVARIANTS:
-  - hub serves live https://www.aienos.com/ and https://interplane.io/ on port 80/443.
+  - hub serves live https://www.aienos.com/ and https://github.com/drakestapleton on port 80/443.
   - NEVER touches system nginx, /etc/nginx, /var/log/nginx, or CPUs 0 and 1.
   - Servers run strictly pinned to CPU 3 (taskset -c 3) with MemoryMax=128M if systemd-run works.
   - Load generator runs strictly pinned to CPU 2 (taskset -c 2), 1 thread, brief 3.0s arms.
